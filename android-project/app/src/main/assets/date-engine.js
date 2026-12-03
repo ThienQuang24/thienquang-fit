@@ -75,8 +75,8 @@ const DateEngine = {
       3: { key: 'wed', label: 'Thứ Tư', short: 'T4' },
       4: { key: 'thu', label: 'Thứ Năm', short: 'T5' },
       5: { key: 'fri', label: 'Thứ Sáu', short: 'T6' },
-      6: { key: 'weekend', label: 'Thứ Bảy', short: 'T7' },
-      0: { key: 'weekend', label: 'Chủ Nhật', short: 'CN' }
+      6: { key: 'sat', label: 'Thứ Bảy', short: 'T7' },
+      0: { key: 'sun', label: 'Chủ Nhật', short: 'CN' }
     };
     return map[date.getDay()] || map[1];
   },

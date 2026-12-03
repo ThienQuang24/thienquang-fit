@@ -61,23 +61,23 @@ const OfflineCoach = {
     }
 
     return {
-      text: `Tôi đã thiết kế bài bổ sung: <strong>Cable Kneeling Crunch (Gập bụng cáp)</strong> • 4 hiệp x 15 reps (20kg):`,
+      text: `Tôi đã thiết kế bài bổ sung: <strong>Ab Crunch Machine (Máy Gập Bụng Ngồi)</strong> • 4 hiệp x 15 reps (25–35kg):`,
       actionHtml: `
         <button onclick="AICoach.applyAddExercise('mon', {
-          name: 'Cable Kneeling Crunch (Gập bụng cáp)',
+          name: 'Ab Crunch Machine (Máy gập bụng ngồi)',
           target: 'Cơ múi bụng trên & giữa',
-          machine: 'Máy cáp quỳ gối dây thừng',
-          weight: '15kg - 20kg',
+          machine: 'Máy gập bụng ngồi có tạ',
+          weight: '25kg - 35kg',
           sets: '4 hiệp x 15 reps',
-          rest: '45s',
-          img: 'assets/exercises/cable_kneeling_crunch/0.jpg',
-          imgEnd: 'assets/exercises/cable_kneeling_crunch/1.jpg',
-          detailId: 'cable_kneeling_crunch',
-          tip: 'Khóa chặt hông, cuộn cột sống đưa chỏ chạm đùi, thở hết hơi siết cơ bụng.',
-          setupAngle: 'Quỳ gối cách cáp 1m',
-          mistake: 'Không ngồi sụp mông xuống gót chân.'
+          rest: '60s',
+          img: 'assets/exercises/ab_crunch_machine/0.jpg',
+          imgEnd: 'assets/exercises/ab_crunch_machine/1.jpg',
+          detailId: 'ab_crunch_machine',
+          tip: 'Ngồi tựa lưng sát đệm, gồng bụng cuộn người về trước thở hết hơi.',
+          setupAngle: 'Ngồi thẳng chỉnh đệm vừa tầm ngực',
+          mistake: 'Không kéo giật cổ hay dùng đà chân.'
         })" class="w-full py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 rounded-xl font-black text-xs flex items-center justify-center gap-1.5 shadow-lg shadow-emerald-500/25 transition-all active:scale-95">
-          <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> ⚡ Thêm Bài Gập Bụng Cáp Vào Thứ Hai
+          <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> ⚡ Thêm Bài Máy Gập Bụng Vào Thứ Hai
         </button>
       `
     };

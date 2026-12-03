@@ -98,15 +98,15 @@ const ExerciseDetails = {
     goldenRule: "Chuyển động bằng hông (Hip Hinge), KHÔNG cong lưng cúi người như nhặt đồ.",
     caloriesBurn: "Đốt mỡ đùi sau, nâng cao cơ mông, khắc phục chứng võng lưng do ngồi nhiều."
   },
-  cable_kneeling_crunch: {
+  ab_crunch_machine: {
     steps: [
-      "Tư thế quỳ: Quỳ gối cách máy cáp 1 mét, cầm dây thừng đặt 2 bên tai ngang thái dương.",
-      "Cuộn bụng (Thở ra): Cố định hông, cuộn cong cột sống đưa cùi chỏ chạm về phía đùi.",
-      "Siết đỉnh: Thở hết toàn bộ không khí ra khỏi phổi, siết nghẹt cơ bụng 1.5 giây.",
-      "Trở về (Hít vào): Nhả lưng lên chậm có kiểm soát, cảm nhận cơ bụng căng giãn."
+      "Setup máy: Ngồi vào máy gập bụng, chỉnh chiều cao ghế sao cho đệm vai/tay nắm vừa tầm ngực, chọn chốt tạ 25-40kg.",
+      "Tư thế chuẩn bị: Lưng áp nhẹ đệm tựa, hai bàn chân móc cố định dưới thanh đệm hoặc đạp vững sàn.",
+      "Cuộn bụng (Thở ra): Gồng cứng cơ bụng kéo thân trên gập cong xuống về phía đùi, thở hết hơi ra ngoài và siết đỉnh 1 giây.",
+      "Nhả về (Hít vào): Từ từ mở lưng trở lại vị trí ban đầu trong 2 giây, không thả rơi chốt tạ đập xuống đáy."
     ],
-    goldenRule: "Chỉ cuộn cột sống bằng cơ bụng, KHÔNG ngồi thụt mông xuống gót chân lấy đà.",
-    caloriesBurn: "Tạo các rãnh múi bụng trên và giữa dày nét, siết nhỏ vòng eo 80cm."
+    goldenRule: "Dùng lực cơ bụng cuộn cong lồng ngực về xương chậu, KHÔNG dùng lực tay kéo ghì thanh nắm.",
+    caloriesBurn: "Tăng độ dày các múi bụng 6 múi nhanh nhất và bảo vệ hoàn toàn đầu gối/thắt lưng."
   },
   cat_cow: {
     steps: [

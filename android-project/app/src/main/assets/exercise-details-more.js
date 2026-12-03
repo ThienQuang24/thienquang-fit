@@ -30,15 +30,75 @@ Object.assign(ExerciseDetails, {
     goldenRule: "Nếu xà kép không trợ lực quá nặng, hãy dùng máy Assisted Dips hoặc tập ghế Bench Dips để kiểm soát tốt khớp vai.",
     caloriesBurn: "Làm dày bắp tay sau và cắt nét phần rìa ngực dưới rõ rệt."
   },
-  face_pull: {
+  dumbbell_incline_row: {
     steps: [
-      "Setup cáp: Đặt ròng rọc ngang tầm mắt, gắn dây thừng (Rope), nắm 2 đầu dây với ngón cái hướng về phía mặt.",
-      "Tư thế: Lùi lại 2 bước cho dây căng, đứng chân trước chân sau giữ trụ vững, gồng nhẹ cơ bụng.",
-      "Kéo dây (Thở ra): Kéo dây thẳng về phía trán/mắt, đồng thời tách rộng 2 bàn tay ra 2 bên tai và ép 2 bả vai.",
-      "Nhả về (Hít vào): Duỗi tay từ từ trở lại vị trí căng cáp trong 2 giây, không để tạ chạm đáy."
+      "Setup ghế: Chỉnh ghế dốc góc 30°-45°, nằm úp sấp ngực tựa chặt lên mặt đệm ghế để cố định cột sống.",
+      "Cầm tạ: Hai tay duỗi thẳng xuống cầm 2 quả tạ đơn, lòng bàn tay hướng vào nhau hoặc hướng về đùi.",
+      "Kéo lên (Thở ra): Kéo 2 cùi chỏ lên cao ép chặt hai bả vai vào nhau ở đỉnh, giữ 1 giây cảm nhận lưng trên & vai sau căng cứng.",
+      "Hạ chậm (Hít vào): Hạ tạ từ từ xuống hết biên độ trong 2 giây cho xô và cầu vai giãn mở hoàn toàn."
     ],
-    goldenRule: "Cùi chỏ luôn nâng cao ngang vai suốt lúc kéo! Đây là bài thuốc tiên chữa đau cổ vai gáy cho dân văn phòng.",
-    caloriesBurn: "Khắc phục vai khom gù, xây dựng vai sau tròn đều khỏe khớp vai."
+    goldenRule: "Ngực luôn dán sát mặt ghế khi kéo — cực kỳ dễ tập, triệt tiêu hoàn toàn áp lực lên thắt lưng dưới.",
+    caloriesBurn: "Khắc phục vai khom gù dân văn phòng, làm dày lưng trên và vai sau."
+  },
+  cable_chest_press: {
+    steps: [
+      "Setup máy cáp: Chỉnh 2 ròng rọc ngang tầm ngực, đặt ghế ngồi giữa khung cáp và ngồi thẳng lưng tựa chắc.",
+      "Vào vị trí: Nắm 2 tay cầm cáp kéo về ngang hai bên ngực, ép chặt hai bả vai ra sau.",
+      "Đẩy tới (Thở ra): Đẩy hai tay cầm thẳng về phía trước chạm nhẹ gần nhau trước ngực, siết căng cơ ngực 1 giây.",
+      "Mở về (Hít vào): Thu tay chậm rãi trong 2-3 giây về ngang ngực cho cơ ngực giãn sâu."
+    ],
+    goldenRule: "Cáp tạo lực căng liên tục ở cả điểm đẩy và điểm thu về — tăng mức tạ từng nấc cho đến khi 2 rep cuối thấy nặng.",
+    caloriesBurn: "Đẩy căng cơ ngực toàn diện với độ êm khớp cao hơn tạ đòn."
+  },
+  leg_extensions: {
+    steps: [
+      "Setup máy: Ngồi tựa lưng sát đệm ghế, chỉnh đệm con lăn nằm ngay trên cổ chân (ngay trên mu bàn chân).",
+      "Giữ thân: Hai tay nắm chặt tay cầm hai bên ghế để khóa chặt hông dính xuống đệm.",
+      "Đá lên (Thở ra): Dùng cơ đùi trước đá thẳng 2 chân lên đến khi gần thẳng hoàn toàn, siết đỉnh 1 giây.",
+      "Hạ chậm (Hít vào): Hạ tạ xuống có kiểm soát trong 2-3 giây, dừng ngay trước khi tạ chạm đáy."
+    ],
+    goldenRule: "Không đá giật lấy đà bằng lưng dưới! Đây là bài tập máy cô lập cơ đùi trước cực kỳ an toàn cho gối.",
+    caloriesBurn: "Cắt nét cơ đùi trước 4 đầu, tăng cường sức mạnh quanh khớp gối."
+  },
+  lying_leg_curls: {
+    steps: [
+      "Setup máy: Nằm sấp lên đệm máy móc đùi sau, sao cho đầu gối nằm vừa sát mép đệm, con lăn tỳ ở bắp chân dưới.",
+      "Khóa hông: Nắm chặt tay cầm phía trước, ép sát phần xương chậu và đùi dính xuống mặt đệm.",
+      "Móc chân (Thở ra): Cuộn gót chân về sát phía mông nhanh dứt khoát và siết căng đùi sau 1 giây.",
+      "Duỗi chậm (Hít vào): Hạ chân xuống từ từ trong 2-3 giây, không để tạ đập cạch vào đáy."
+    ],
+    goldenRule: "TUYỆT ĐỐI KHÔNG NHỔM MÔNG LÊN KHI MÓC TẠ! Ép chặt hông xuống đệm suốt bài.",
+    caloriesBurn: "Làm săn chắc mặt sau đùi và hỗ trợ nâng mông cân đối."
+  },
+  machine_shoulder_press: {
+    steps: [
+      "Setup máy: Ngồi vào máy đẩy vai, chỉnh chiều cao ghế sao cho hai tay cầm ngang tầm vai/tai và lưng áp sát đệm.",
+      "Vào vị trí: Nắm chặt tay cầm (ưu tiên nắm hướng thẳng nhẹ về trước để bảo vệ khớp vai), gồng chặt cơ bụng.",
+      "Đẩy lên (Thở ra): Đẩy thẳng thanh đòn máy lên qua đầu đến gần duỗi thẳng tay nhưng không khóa cứng cùi chỏ.",
+      "Hạ chậm (Hít vào): Hạ tạ từ từ trong 2 giây về ngang vai, không để khối tạ chạm cạch xuống đáy."
+    ],
+    goldenRule: "Máy đã định hướng sẵn quỹ đạo chuẩn nên cực kỳ an toàn cho vai và cho phép đẩy tạ nặng hơn tạ đơn!",
+    caloriesBurn: "Xây bờ vai vuông vức dày khỏe, tạo khung V-Taper giúp eo trông nhỏ hơn."
+  },
+  machine_bicep_curl: {
+    steps: [
+      "Setup máy: Ngồi vào máy tập tay trước, chỉnh ghế sao cho hai nách tỳ gọn lên đỉnh đệm dốc, sau cánh tay áp trọn vào đệm.",
+      "Cầm tay: Nắm chặt hai tay cầm máy, lòng bàn tay hướng lên trên, chọn mức tạ 25-35kg vừa sức.",
+      "Cuộn lên (Thở ra): Dùng cơ bắp tay trước cuộn tay cầm lên hết cỡ về phía vai, siết cứng chuột tay 1 giây.",
+      "Hạ chậm (Hít vào): Duỗi tay xuống gần thẳng trong 2-3 giây nhưng giữ lực căng liên tục, không bật khớp chỏ."
+    ],
+    goldenRule: "Nhờ đệm tỳ và trục quay của máy, bạn không bao giờ bị vung lưng ăn gian và lên tạ rất nhanh.",
+    caloriesBurn: "Tăng độ dày, nét và sức mạnh bắp tay trước cân đối hai bên."
+  },
+  machine_preacher_curls: {
+    steps: [
+      "Setup máy: Chỉnh độ cao ghế ngồi sao cho nách tỳ gọn lên đỉnh đệm dốc và mặt sau cánh tay áp trọn vào đệm.",
+      "Cầm tay: Nắm tay cầm máy với lòng bàn tay ngửa, chọn mức tạ 25-35kg vừa sức.",
+      "Cuộn lên (Thở ra): Dùng bắp tay trước cuộn tay cầm lên cao, siết cứng chuột tay 1 giây.",
+      "Hạ chậm (Hít vào): Duỗi tay xuống gần thẳng trong 2-3 giây nhưng không khóa bật khớp cùi chỏ."
+    ],
+    goldenRule: "Đệm dốc đã khóa chết vai nên bạn không thể ăn gian lấy đà — tập trung 100% vào bắp tay trước.",
+    caloriesBurn: "Phát triển bắp tay trước to dày và sắc nét nhanh chóng."
   },
   dumbbell_bicep_curl: {
     steps: [
