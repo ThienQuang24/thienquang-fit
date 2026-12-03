@@ -108,15 +108,15 @@ const ExerciseDetails = {
     goldenRule: "Mắt luôn nhìn chếch lên trần nhà, dùng cơ bụng kéo người lên chứ KHÔNG dùng tay ghì kéo cổ!",
     caloriesBurn: "Siết nét toàn bộ múi bụng trên và giữa cực nhanh trên chiếc ghế dốc có ở mọi phòng gym."
   },
-  russian_twist: {
+  dumbbell_side_bend: {
     steps: [
-      "Tư thế ngồi: Ngồi trên thảm hoặc ghế phẳng, hơi ngả lưng về sau góc 45°, chân co đặt gót xuống sàn (hoặc gài dưới chân ghế).",
-      "Cầm tạ: Hai tay cầm 1 đĩa tạ (5kg-10kg) hoặc 1 quả tạ đơn đưa thẳng nhẹ trước ngực.",
-      "Xoay eo (Thở ra): Giữ lưng thẳng, xoay toàn bộ thân trên và vai sang bên phải siết chặt cơ liên sườn.",
-      "Đổi bên: Xoay mượt sang bên trái và siết tương tự, duy trì hơi thở đều từng nhịp xoay."
+      "Tư thế chuẩn bị: Đứng thẳng chân rộng bằng vai, một tay cầm 1 quả tạ đơn (10-14kg) buông dọc thân, tay còn lại chống hông.",
+      "Nghiêng sang bên cầm tạ (Hít vào): Giữ hông cố định, từ từ nghiêng thân trên sang phía tay cầm tạ hết biên độ tự nhiên.",
+      "Kéo thẳng lên (Thở ra): Dùng cơ liên sườn bên đối diện siết kéo thân trên trở lại vị trí thẳng đứng (hơi nghiêng nhẹ qua bên kia 5°).",
+      "Đổi bên: Tập đủ 15 lần cho một bên rồi chuyển tạ sang tay kia tập đều hai bên hông."
     ],
-    goldenRule: "Xoay cả lồng ngực và vai theo đĩa tạ chứ không chỉ quơ hai cánh tay qua lại.",
-    caloriesBurn: "Đánh tan mỡ hông hai bên, khắc rãnh V-Cut thắt eo 80cm cực hiệu quả."
+    goldenRule: "Chỉ cầm tạ MỘT BÊN TAY mỗi lượt! Cầm 2 tay cùng lúc sẽ triệt tiêu lực đối kháng của bài tập.",
+    caloriesBurn: "Làm săn chắc cơ liên sườn hai bên eo, hỗ trợ ổn định cột sống khi nâng tạ nặng."
   },
   cat_cow: {
     steps: [

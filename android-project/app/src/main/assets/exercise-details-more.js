@@ -80,16 +80,6 @@ Object.assign(ExerciseDetails, {
     goldenRule: "Máy đã định hướng sẵn quỹ đạo chuẩn nên cực kỳ an toàn cho vai và cho phép đẩy tạ nặng hơn tạ đơn!",
     caloriesBurn: "Xây bờ vai vuông vức dày khỏe, tạo khung V-Taper giúp eo trông nhỏ hơn."
   },
-  machine_bicep_curl: {
-    steps: [
-      "Setup máy: Ngồi vào máy tập tay trước, chỉnh ghế sao cho hai nách tỳ gọn lên đỉnh đệm dốc, sau cánh tay áp trọn vào đệm.",
-      "Cầm tay: Nắm chặt hai tay cầm máy, lòng bàn tay hướng lên trên, chọn mức tạ 25-35kg vừa sức.",
-      "Cuộn lên (Thở ra): Dùng cơ bắp tay trước cuộn tay cầm lên hết cỡ về phía vai, siết cứng chuột tay 1 giây.",
-      "Hạ chậm (Hít vào): Duỗi tay xuống gần thẳng trong 2-3 giây nhưng giữ lực căng liên tục, không bật khớp chỏ."
-    ],
-    goldenRule: "Nhờ đệm tỳ và trục quay của máy, bạn không bao giờ bị vung lưng ăn gian và lên tạ rất nhanh.",
-    caloriesBurn: "Tăng độ dày, nét và sức mạnh bắp tay trước cân đối hai bên."
-  },
   machine_preacher_curls: {
     steps: [
       "Setup máy: Chỉnh độ cao ghế ngồi sao cho nách tỳ gọn lên đỉnh đệm dốc và mặt sau cánh tay áp trọn vào đệm.",

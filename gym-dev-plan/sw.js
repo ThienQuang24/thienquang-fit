@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thienquangfit-v35';
+const CACHE_NAME = 'thienquangfit-v37';
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();

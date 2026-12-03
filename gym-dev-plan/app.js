@@ -232,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderWaterTracker();
   renderSchedule();
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw.js?v=20261203_v35').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=20261203_v37').then(r => r.update()).catch(() => {});
   }
   const isAndroid = !!window.AndroidBridge;
   const isWebGranted = (window.Notification && Notification.permission === "granted");

@@ -1,6 +1,6 @@
 # 📘 Hướng Dẫn Kết Nối GitHub, Quy Trình Chỉnh Sửa & Mô Tả Chi Tiết Ứng Dụng THIENQUANG FIT
 
-Tài liệu này hướng dẫn chi tiết cách kéo mã nguồn dự án từ GitHub về máy tính để chỉnh sửa, đồng bộ sang ứng dụng Android APK, đẩy code ngược lên GitHub, đồng thời tổng hợp đầy đủ kiến trúc và các tính năng hiện có của ứng dụng **THIENQUANG FIT** (phiên bản `v1.0.6`).
+Tài liệu này hướng dẫn chi tiết cách kéo mã nguồn dự án từ GitHub về máy tính để chỉnh sửa, đồng bộ sang ứng dụng Android APK, đẩy code ngược lên GitHub, đồng thời tổng hợp đầy đủ kiến trúc và các tính năng hiện có của ứng dụng **THIENQUANG FIT** (phiên bản `v1.0.8`).
 
 ---
 
@@ -9,7 +9,7 @@ Tài liệu này hướng dẫn chi tiết cách kéo mã nguồn dự án từ 
 - **Tài khoản GitHub:** `ThienQuang24`
 - **Repository:** [https://github.com/ThienQuang24/thienquang-fit](https://github.com/ThienQuang24/thienquang-fit)
 - **Nhánh chính:** `main`
-- **Link tải nhanh APK phát hành (v1.0.6):** [ThienQuangFit.apk (GitHub Release)](https://github.com/ThienQuang24/thienquang-fit/releases/download/v1.0.6/ThienQuangFit.apk)
+- **Link tải nhanh APK phát hành (v1.0.8):** [ThienQuangFit.apk (GitHub Release)](https://github.com/ThienQuang24/thienquang-fit/releases/download/v1.0.8/ThienQuangFit.apk)
 
 > **Lưu ý cấu trúc Repo:** Kho `thienquang-fit` chứa toàn bộ dự án **THIENQUANG FIT** (`gym-dev-plan/` và `android-project/`) cùng một số thư mục dự án khác trước đây trong workspace (`ai_dj_bot/`, `ai_survival/`, `di-chua-online/`, ...). Khi chỉnh sửa app thể hình, bạn chỉ cần làm việc trong hai thư mục chính là `gym-dev-plan/` và `android-project/`.
 
@@ -64,7 +64,7 @@ python3 -m http.server 3333 --directory gym-dev-plan
 Sau đó mở trình duyệt tại: `http://localhost:3333`.
 
 > **Lưu ý cache khi sửa code JS/HTML:**  
-> Ứng dụng dùng Service Worker (`gym-dev-plan/sw.js`) và query string version trên thẻ `<script>` trong `gym-dev-plan/index.html` (hiện tại là `?v=20261203_v35` và `CACHE_NAME = 'thienquangfit-v35'`). Khi chỉnh sửa file `.js`, nhớ tăng số phiên bản (ví dụ `v36`) ở cả `sw.js`, `app.js` và `index.html` để trình duyệt/APK nhận bản mới ngay.
+> Ứng dụng dùng Service Worker (`gym-dev-plan/sw.js`) và query string version trên thẻ `<script>` trong `gym-dev-plan/index.html` (hiện tại là `?v=20261203_v37` và `CACHE_NAME = 'thienquangfit-v37'`). Khi chỉnh sửa file `.js`, nhớ tăng số phiên bản (ví dụ `v38`) ở cả `sw.js`, `app.js` và `index.html` để trình duyệt/APK nhận bản mới ngay.
 
 ---
 
@@ -130,7 +130,7 @@ thienquang-fit/
 └── android-project/                 # Native Android WebView Wrapper (Java, Gradle)
     └── app/src/main/
         ├── AndroidManifest.xml      # Quyền INTERNET, POST_NOTIFICATIONS, VIBRATE
-        ├── build.gradle             # minSdk 24, targetSdk 34, versionCode 7 (v1.0.6)
+        ├── build.gradle             # minSdk 24, targetSdk 34, versionCode 9 (v1.0.8)
         ├── assets/                  # Bản sao đồng bộ từ gym-dev-plan/
         └── java/com/thienquangfit/app/
             └── MainActivity.java    # WebView + AndroidBridge + NotificationChannel
