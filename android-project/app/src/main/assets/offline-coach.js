@@ -61,23 +61,23 @@ const OfflineCoach = {
     }
 
     return {
-      text: `Tôi đã thiết kế bài bổ sung: <strong>Ab Crunch Machine (Máy Gập Bụng Ngồi)</strong> • 4 hiệp x 15 reps (25–35kg):`,
+      text: `Tôi đã thiết kế bài bổ sung: <strong>Decline Bench Crunch (Gập Bụng Ghế Dốc)</strong> • 4 hiệp x 15 reps (Ôm tạ 5–10kg):`,
       actionHtml: `
         <button onclick="AICoach.applyAddExercise('mon', {
-          name: 'Ab Crunch Machine (Máy gập bụng ngồi)',
+          name: 'Decline Bench Crunch (Ghế dốc)',
           target: 'Cơ múi bụng trên & giữa',
-          machine: 'Máy gập bụng ngồi có tạ',
-          weight: '25kg - 35kg',
+          machine: 'Ghế dốc gập bụng + Đĩa tạ',
+          weight: 'Bodyweight / +Đĩa tạ 5-10kg',
           sets: '4 hiệp x 15 reps',
           rest: '60s',
-          img: 'assets/exercises/ab_crunch_machine/0.jpg',
-          imgEnd: 'assets/exercises/ab_crunch_machine/1.jpg',
-          detailId: 'ab_crunch_machine',
-          tip: 'Ngồi tựa lưng sát đệm, gồng bụng cuộn người về trước thở hết hơi.',
-          setupAngle: 'Ngồi thẳng chỉnh đệm vừa tầm ngực',
-          mistake: 'Không kéo giật cổ hay dùng đà chân.'
+          img: 'assets/exercises/decline_crunch/0.jpg',
+          imgEnd: 'assets/exercises/decline_crunch/1.jpg',
+          detailId: 'decline_crunch',
+          tip: 'Móc chân chắc lên đệm ghế dốc, cuộn bụng lên 45° thở hết hơi.',
+          setupAngle: 'Ghế dốc 15-30°',
+          mistake: 'Không dùng tay ghì kéo đầu cổ.'
         })" class="w-full py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 rounded-xl font-black text-xs flex items-center justify-center gap-1.5 shadow-lg shadow-emerald-500/25 transition-all active:scale-95">
-          <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> ⚡ Thêm Bài Máy Gập Bụng Vào Thứ Hai
+          <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> ⚡ Thêm Bài Gập Bụng Ghế Dốc Vào Thứ Hai
         </button>
       `
     };

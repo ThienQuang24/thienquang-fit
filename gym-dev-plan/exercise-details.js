@@ -98,15 +98,25 @@ const ExerciseDetails = {
     goldenRule: "Chuyển động bằng hông (Hip Hinge), KHÔNG cong lưng cúi người như nhặt đồ.",
     caloriesBurn: "Đốt mỡ đùi sau, nâng cao cơ mông, khắc phục chứng võng lưng do ngồi nhiều."
   },
-  ab_crunch_machine: {
+  decline_crunch: {
     steps: [
-      "Setup máy: Ngồi vào máy gập bụng, chỉnh chiều cao ghế sao cho đệm vai/tay nắm vừa tầm ngực, chọn chốt tạ 25-40kg.",
-      "Tư thế chuẩn bị: Lưng áp nhẹ đệm tựa, hai bàn chân móc cố định dưới thanh đệm hoặc đạp vững sàn.",
-      "Cuộn bụng (Thở ra): Gồng cứng cơ bụng kéo thân trên gập cong xuống về phía đùi, thở hết hơi ra ngoài và siết đỉnh 1 giây.",
-      "Nhả về (Hít vào): Từ từ mở lưng trở lại vị trí ban đầu trong 2 giây, không thả rơi chốt tạ đập xuống đáy."
+      "Setup ghế dốc: Chỉnh độ dốc vừa phải (15°-30°), móc chắc hai cổ chân vào đệm giữ chân ở đỉnh ghế.",
+      "Tư thế chuẩn bị: Ngả lưng xuống ghế, hai tay đặt nhẹ sau tai hoặc ôm thêm đĩa tạ 5-10kg trước ngực nếu muốn tập nặng.",
+      "Gập bụng (Thở ra): Gồng cứng cơ bụng kéo phần vai và lưng trên cuộn lên khỏi ghế khoảng 30°-45°, siết đỉnh 1 giây.",
+      "Hạ chậm (Hít vào): Hạ lưng xuống từ từ có kiểm soát trong 2 giây, không ngửa đập lưng xuống ghế."
     ],
-    goldenRule: "Dùng lực cơ bụng cuộn cong lồng ngực về xương chậu, KHÔNG dùng lực tay kéo ghì thanh nắm.",
-    caloriesBurn: "Tăng độ dày các múi bụng 6 múi nhanh nhất và bảo vệ hoàn toàn đầu gối/thắt lưng."
+    goldenRule: "Mắt luôn nhìn chếch lên trần nhà, dùng cơ bụng kéo người lên chứ KHÔNG dùng tay ghì kéo cổ!",
+    caloriesBurn: "Siết nét toàn bộ múi bụng trên và giữa cực nhanh trên chiếc ghế dốc có ở mọi phòng gym."
+  },
+  russian_twist: {
+    steps: [
+      "Tư thế ngồi: Ngồi trên thảm hoặc ghế phẳng, hơi ngả lưng về sau góc 45°, chân co đặt gót xuống sàn (hoặc gài dưới chân ghế).",
+      "Cầm tạ: Hai tay cầm 1 đĩa tạ (5kg-10kg) hoặc 1 quả tạ đơn đưa thẳng nhẹ trước ngực.",
+      "Xoay eo (Thở ra): Giữ lưng thẳng, xoay toàn bộ thân trên và vai sang bên phải siết chặt cơ liên sườn.",
+      "Đổi bên: Xoay mượt sang bên trái và siết tương tự, duy trì hơi thở đều từng nhịp xoay."
+    ],
+    goldenRule: "Xoay cả lồng ngực và vai theo đĩa tạ chứ không chỉ quơ hai cánh tay qua lại.",
+    caloriesBurn: "Đánh tan mỡ hông hai bên, khắc rãnh V-Cut thắt eo 80cm cực hiệu quả."
   },
   cat_cow: {
     steps: [

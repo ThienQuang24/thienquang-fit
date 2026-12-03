@@ -3,7 +3,7 @@ const AICoach = {
   chatHistory: JSON.parse(localStorage.getItem('tqfit_ai_chat') || '[]'),
 
   quickPrompts: [
-    { title: "⚡ Thêm bài máy gập bụng T2", query: "Thêm bài máy gập bụng ngồi Ab Crunch Machine vào lịch Thứ Hai giúp tôi." },
+    { title: "⚡ Thêm bài gập bụng ghế dốc T2", query: "Thêm bài gập bụng ghế dốc Decline Crunch vào lịch Thứ Hai giúp tôi." },
     { title: "🎯 Siết xong đổi tăng cơ V-Taper", query: "Tôi đã siết eo thành công về 80cm, tạo lịch mới tăng cơ xẻ rãnh V-Taper cho tôi." },
     { title: "🩹 Đau cổ tay đổi bài máy", query: "Hôm nay tôi mỏi cổ tay, đổi bài đẩy ngực tạ đơn sang máy ép ngực Pec Deck êm hơn." },
     { title: "🏠 Trời mưa tạo lịch tập tại nhà", query: "Hôm nay trời mưa không đến phòng gym được, tạo lịch tập tại nhà 30 phút cho tôi." },
