@@ -2,7 +2,7 @@
 const v2HypertrophyWeeklyData = {
   mon: {
     dayName: "Thứ Hai",
-    focus: "Hypertrophy Push (Dày Khối Ngực Trên & Vai Vuông)",
+    focus: "Hypertrophy Push (Đẩy Ngực Nặng & Vai Vuông Thiết Bị Gym)",
     meals: {
       bf: "2 quả trứng ốp la + 2 lát bánh mì đen ngũ cốc + 1 ly sữa đậu nành. ~420 kcal",
       coffee: "Americano đá + 1 gói đường ăn kiêng. ~2 kcal",
@@ -13,16 +13,16 @@ const v2HypertrophyWeeklyData = {
       dinner: "Cá hồi áp chảo hoặc ức gà áp chảo sốt tiêu + khoai tây nghiền. ~580 kcal"
     },
     gym: [
-      { name: "Heavy Incline Dumbbell Press", target: "Dày khối ngực trên", machine: "Ghế nghiêng 30° - Tạ đơn nặng", weight: "12kg - 14kg/bên", sets: "4 hiệp x 8-10 reps", rest: "75s", img: "assets/exercises/incline_dumbbell_press/0.jpg", imgEnd: "assets/exercises/incline_dumbbell_press/1.jpg", tip: "Mức tạ nặng kích hoạt sợi cơ dày, hạ chậm 3 giây siết đỉnh 1 giây.", setupAngle: "Ghế nghiêng 30°", mistake: "Không để tạ rơi tự do khi hạ." },
-      { name: "Barbell Flat Bench Press", target: "Toàn bộ cơ ngực", machine: "Đòn tạ Olympic & Ghế phẳng", weight: "40kg - 45kg", sets: "4 hiệp x 8-10 reps", rest: "90s", img: "assets/exercises/barbell_bench_press/0.jpg", imgEnd: "assets/exercises/barbell_bench_press/1.jpg", tip: "Hạ đòn chạm xương ức, khóa vai ép chân xuống sàn đẩy bùng nổ.", setupAngle: "Ghế phẳng 180°", mistake: "Không nhấc mông khỏi ghế." },
-      { name: "Dumbbell Arnold Press", target: "Toàn bộ 3 đầu cơ vai", machine: "Ghế tựa 85° - Tạ đơn", weight: "8kg - 10kg/bên", sets: "3 hiệp x 10 reps", rest: "60s", img: "assets/exercises/seated_dumbbell_shoulder_press/0.jpg", imgEnd: "assets/exercises/seated_dumbbell_shoulder_press/1.jpg", tip: "Xoay cổ tay từ ngực lên đỉnh đầu, mở rộng biên độ vai vuông vức.", setupAngle: "Ghế tựa 85°", mistake: "Không giật tạ bằng lưng." },
-      { name: "Weighted Dips (Xà kép)", target: "Ngực dưới & Tay sau dày", machine: "Khung xà kép", weight: "Bodyweight + Đai tạ 5kg", sets: "3 hiệp x 8-10 cái", rest: "60s", img: "assets/exercises/weighted_dips/0.jpg", imgEnd: "assets/exercises/weighted_dips/1.jpg", tip: "Nghiêng người về trước 15° để ăn ngực, hạ cùi chỏ 90 độ.", setupAngle: "Thân người hơi đổ trước", mistake: "Không hạ quá sâu gây chấn thương vai." },
-      { name: "Cardio Dốc Nhẹ Giữ Nét", target: "Duy trì tim mạch", machine: "Máy chạy bộ", weight: "Dốc: 6% | Tốc độ: 5.0 km/h", sets: "12 phút", rest: "Hạ nhiệt", img: "assets/exercises/incline_treadmill/0.jpg", imgEnd: "assets/exercises/incline_treadmill/1.jpg", tip: "Giữ 12 phút nhẹ nhàng để không dị hóa (tiêu) cơ bắp.", setupAngle: "Dốc nhẹ 6%", mistake: "Không chạy gắng sức quá 15 phút." }
+      { name: "Barbell Flat Bench Press", target: "Toàn bộ cơ ngực dày khỏe", machine: "Đòn tạ Olympic & Ghế phẳng", weight: "45kg - 55kg (tăng dần)", sets: "4 hiệp x 8-10 reps", rest: "90s", img: "assets/exercises/barbell_bench_press/0.jpg", imgEnd: "assets/exercises/barbell_bench_press/1.jpg", detailId: "barbell_bench_press", tip: "Hạ đòn chạm xương ức, khóa vai ép chân xuống sàn đẩy bùng nổ.", setupAngle: "Ghế phẳng 180°", mistake: "Không nhấc mông khỏi ghế." },
+      { name: "Heavy Incline Dumbbell Press", target: "Dày khối ngực trên", machine: "Ghế nghiêng 30° - Tạ đơn nặng", weight: "14kg - 18kg/bên", sets: "4 hiệp x 8-10 reps", rest: "75s", img: "assets/exercises/incline_dumbbell_press/0.jpg", imgEnd: "assets/exercises/incline_dumbbell_press/1.jpg", detailId: "incline_dumbbell_press", tip: "Mức tạ nặng kích hoạt sợi cơ dày, hạ chậm 3 giây siết đỉnh 1 giây.", setupAngle: "Ghế nghiêng 30°", mistake: "Không để tạ rơi tự do khi hạ." },
+      { name: "Seated Dumbbell Shoulder Press", target: "Toàn bộ cơ vai vuông vức", machine: "Ghế tựa 85° - Tạ đơn nặng", weight: "12kg - 16kg/bên", sets: "4 hiệp x 8-10 reps", rest: "75s", img: "assets/exercises/seated_dumbbell_shoulder_press/0.jpg", imgEnd: "assets/exercises/seated_dumbbell_shoulder_press/1.jpg", detailId: "seated_dumbbell_shoulder_press", tip: "Đẩy thẳng qua đầu có kiểm soát, khóa chặt lưng dưới vào ghế.", setupAngle: "Ghế tựa 85°", mistake: "Không giật tạ bằng lưng." },
+      { name: "Máy Xà Kép Trợ Lực (Assisted Dips)", target: "Ngực dưới & Tay sau dày", machine: "Máy Assisted Dips / Đai tạ", weight: "Trợ lực nhẹ hoặc +5kg", sets: "3 hiệp x 10-12 reps", rest: "60s", img: "assets/exercises/dips_triceps/0.jpg", imgEnd: "assets/exercises/dips_triceps/1.jpg", detailId: "dips_triceps", tip: "Nghiêng người về trước 15° để ăn ngực, hạ cùi chỏ góc 90 độ.", setupAngle: "Thân người hơi đổ trước", mistake: "Không hạ quá sâu gây chấn thương vai." },
+      { name: "Cardio Dốc Nhẹ Giữ Nét", target: "Duy trì tim mạch", machine: "Máy chạy bộ", weight: "Dốc: 6% | Tốc độ: 5.0 km/h", sets: "12 phút", rest: "Hạ nhiệt", img: "assets/exercises/incline_treadmill/0.jpg", imgEnd: "assets/exercises/incline_treadmill/1.jpg", detailId: "incline_treadmill", tip: "Giữ 12 phút nhẹ nhàng để không dị hóa cơ bắp.", setupAngle: "Dốc nhẹ 6%", mistake: "Không chạy gắng sức quá 15 phút." }
     ]
   },
   tue: {
     dayName: "Thứ Ba",
-    focus: "Hypertrophy Pull (Lưng Xô V-Taper Khối Dày)",
+    focus: "Hypertrophy Pull (Lưng Xô V-Taper Khối Dày & Bụng Cáp)",
     meals: {
       bf: "1 tô phở bò tái bắp (nhiều thịt, 1 chén bánh phở, giá trụng). ~480 kcal",
       coffee: "Cà phê đen mộc + đường ăn kiêng. ~2 kcal",
@@ -33,11 +33,11 @@ const v2HypertrophyWeeklyData = {
       dinner: "Tôm hấp sả + canh rong biển thịt băm + 1 củ khoai lang. ~520 kcal"
     },
     gym: [
-      { name: "Lat Pulldown Wide Grip", target: "Lưng xô V-Taper vĩ đại", machine: "Máy kéo xô thẳng đứng", weight: "35kg - 40kg", sets: "4 hiệp x 8-10 reps", rest: "90s", img: "assets/exercises/lat_pulldown/0.jpg", imgEnd: "assets/exercises/lat_pulldown/1.jpg", tip: "Kéo thanh đòn về chạm quai xanh, ép 2 bả vai mở rộng xô chữ V.", setupAngle: "Cầm rộng hơn vai 1 gang tay", mistake: "Không đung đưa người lấy đà." },
-      { name: "Seated Cable Row", target: "Dày bản lưng giữa", machine: "Máy cáp ngang V-Bar", weight: "30kg - 35kg", sets: "4 hiệp x 8-10 reps", rest: "75s", img: "assets/exercises/seated_cable_row/0.jpg", imgEnd: "assets/exercises/seated_cable_row/1.jpg", tip: "Kéo đòn chạm bụng dưới siết lưng dày cộm chống gù lưng.", setupAngle: "Tay nắm chữ V kéo về rốn", mistake: "Cấm cong gù thắt lưng." },
-      { name: "Dumbbell Bicep Curl", target: "Đỉnh chóp bắp tay trước", machine: "2 Quả tạ đơn", weight: "8kg - 10kg/bên", sets: "3 hiệp x 10 reps", rest: "60s", img: "assets/exercises/dumbbell_bicep_curl/0.jpg", imgEnd: "assets/exercises/dumbbell_bicep_curl/1.jpg", tip: "Cuộn tạ xoay ngửa cổ tay ở đỉnh, hạ chậm 3 giây cảm nhận xé cơ.", setupAngle: "Đứng thẳng cố định cùi chỏ", mistake: "Không vung giật người lấy đà." },
-      { name: "Face Pulls", target: "Cầu vai & Vai sau dày khỏe", machine: "Máy cáp ngang mặt", weight: "18kg - 22kg", sets: "3 hiệp x 12 reps", rest: "45s", img: "assets/exercises/face_pull/0.jpg", imgEnd: "assets/exercises/face_pull/1.jpg", tip: "Kéo ngang tầm mắt, tách chỏ sang 2 bên trị dứt điểm cổ rùa.", setupAngle: "Ròng rọc ngang tầm mắt", mistake: "Không kéo chỏ thấp xuống bụng." },
-      { name: "Hanging Leg Raise (Duỗi thẳng chân)", target: "Cơ bụng 6 múi cắt nét", machine: "Xà đơn", weight: "Bodyweight", sets: "3 hiệp x 12-15 cái", rest: "60s", img: "assets/exercises/hanging_knee_raise/0.jpg", imgEnd: "assets/exercises/hanging_knee_raise/1.jpg", tip: "Nâng thẳng 2 chân tạo góc 90° siết cuộn cơ bụng dưới.", setupAngle: "Treo người thẳng", mistake: "Không lấy đà nhún người." }
+      { name: "Lat Pulldown Wide Grip", target: "Lưng xô V-Taper vĩ đại", machine: "Máy kéo xô thẳng đứng", weight: "45kg - 55kg", sets: "4 hiệp x 8-10 reps", rest: "90s", img: "assets/exercises/lat_pulldown/0.jpg", imgEnd: "assets/exercises/lat_pulldown/1.jpg", detailId: "lat_pulldown", tip: "Kéo thanh đòn về chạm quai xanh, ép 2 bả vai mở rộng xô chữ V.", setupAngle: "Cầm rộng hơn vai 1 gang tay", mistake: "Không ngửa người lấy đà." },
+      { name: "Seated Cable Row", target: "Dày bản lưng giữa", machine: "Máy cáp ngang V-Bar", weight: "40kg - 50kg", sets: "4 hiệp x 8-10 reps", rest: "75s", img: "assets/exercises/seated_cable_row/0.jpg", imgEnd: "assets/exercises/seated_cable_row/1.jpg", detailId: "seated_cable_row", tip: "Kéo đòn chạm bụng dưới siết lưng dày cộm chống gù lưng.", setupAngle: "Tay nắm chữ V kéo về rốn", mistake: "Cấm cong gù thắt lưng." },
+      { name: "Face Pulls", target: "Cầu vai & Vai sau dày khỏe", machine: "Máy cáp ngang mặt", weight: "22kg - 28kg", sets: "3 hiệp x 12 reps", rest: "45s", img: "assets/exercises/face_pull/0.jpg", imgEnd: "assets/exercises/face_pull/1.jpg", detailId: "face_pull", tip: "Kéo ngang tầm mắt, tách chỏ sang 2 bên trị dứt điểm cổ rùa.", setupAngle: "Ròng rọc ngang tầm mắt", mistake: "Không kéo chỏ thấp xuống bụng." },
+      { name: "Dumbbell Bicep Curl", target: "Đỉnh chóp bắp tay trước", machine: "2 Quả tạ đơn nặng", weight: "10kg - 14kg/bên", sets: "3 hiệp x 10 reps", rest: "60s", img: "assets/exercises/dumbbell_bicep_curl/0.jpg", imgEnd: "assets/exercises/dumbbell_bicep_curl/1.jpg", detailId: "dumbbell_bicep_curl", tip: "Cuộn tạ xoay ngửa cổ tay ở đỉnh, hạ chậm 3 giây.", setupAngle: "Đứng thẳng cố định cùi chỏ", mistake: "Không vung giật người lấy đà." },
+      { name: "Cable Kneeling Crunch", target: "Cơ bụng 6 múi dày nét", machine: "Máy kéo cáp dây thừng", weight: "30kg - 40kg", sets: "4 hiệp x 12-15 reps", rest: "60s", img: "assets/exercises/cable_kneeling_crunch/0.jpg", imgEnd: "assets/exercises/cable_kneeling_crunch/1.jpg", detailId: "cable_kneeling_crunch", tip: "Cuộn cột sống siết nghẹt cơ bụng với mức tạ nặng dễ kiểm soát.", setupAngle: "Quỳ gối cố định hông", mistake: "Không ngồi thụt mông về gót." }
     ]
   },
   wed: defaultWeeklyData.wed,
@@ -49,14 +49,16 @@ const v2HypertrophyWeeklyData = {
 const v3HomeWeeklyData = {
   mon: {
     dayName: "Thứ Hai",
-    focus: "Home Full Body Circuit (30 Phút Tại Nhà)",
+    focus: "Home Full Body Circuit (30 Phút Tại Nhà Không Máy)",
+    gymTitle: "Vận Động Tại Nhà (Không Cần Máy)",
+    gymDesc: "Giáo án tại nhà linh hoạt khi trời mưa hoặc bận việc.",
     meals: defaultWeeklyData.mon.meals,
     gym: [
-      { name: "Push-ups (Hít đất)", target: "Ngực & Tay sau", machine: "Tại nhà / Thảm tập", weight: "Bodyweight", sets: "4 hiệp x 15 cái", rest: "45s", img: "assets/exercises/pushups/0.jpg", imgEnd: "assets/exercises/pushups/1.jpg", tip: "Siết cứng thân như tấm ván, hạ sâu đẩy căng.", setupAngle: "Thân thẳng tắp", mistake: "Không chùng mông hay cong lưng." },
-      { name: "Dumbbell Lateral Raise", target: "Cơ vai giữa", machine: "2 Tạ đơn nhỏ", weight: "4kg - 6kg/bên", sets: "4 hiệp x 15 reps", rest: "45s", img: "assets/exercises/dumbbell_lateral_raise/0.jpg", imgEnd: "assets/exercises/dumbbell_lateral_raise/1.jpg", tip: "Nâng ngang vai, cùi chỏ hơi cong tạo bờ vai vuông.", setupAngle: "Cùi chỏ dẫn hướng", mistake: "Không nhún người lấy đà." },
-      { name: "Single-Arm Dumbbell Row", target: "Lưng xô chống gù", machine: "Ghế & Tạ đơn", weight: "10kg - 12kg", sets: "4 hiệp x 12 cái/bên", rest: "45s", img: "assets/exercises/single_arm_dumbbell_row/0.jpg", imgEnd: "assets/exercises/single_arm_dumbbell_row/1.jpg", tip: "Kéo tạ sát hông, siết cơ xô ở đỉnh.", setupAngle: "Lưng song song sàn", mistake: "Không xoay vặn thân." },
-      { name: "Mountain Climbers", target: "Cơ bụng dưới & Tim phổi", machine: "Thảm tập", weight: "Bodyweight", sets: "4 hiệp x 30 giây", rest: "30s", img: "assets/exercises/mountain_climbers/0.jpg", imgEnd: "assets/exercises/mountain_climbers/1.jpg", tip: "Kéo gối nhanh liên tục, giữ hông thấp siết bụng.", setupAngle: "Tay chống thẳng vai", mistake: "Không nhổm mông quá cao." },
-      { name: "Bicycle Crunch", target: "Cơ liên sườn múi bụng", machine: "Thảm tập", weight: "Bodyweight", sets: "3 hiệp x 20 cái", rest: "45s", img: "assets/exercises/bicycle_crunch/0.jpg", imgEnd: "assets/exercises/bicycle_crunch/1.jpg", tip: "Xoay cùi chỏ chạm chéo đầu gối ép tan mỡ liên sườn.", setupAngle: "Nằm thảm", mistake: "Không kéo giật cổ." }
+      { name: "Push-ups (Hít đất)", target: "Ngực & Tay sau", machine: "Tại nhà / Thảm tập", weight: "Bodyweight", sets: "4 hiệp x 15 cái", rest: "45s", img: "assets/exercises/pushups/0.jpg", imgEnd: "assets/exercises/pushups/1.jpg", detailId: "pushups", tip: "Siết cứng thân như tấm ván, có thể chống gối nếu thấy nặng.", setupAngle: "Thân thẳng tắp", mistake: "Không chùng mông hay cong lưng." },
+      { name: "Dumbbell Lateral Raise", target: "Cơ vai giữa", machine: "2 Tạ đơn nhỏ", weight: "5kg - 7kg/bên", sets: "4 hiệp x 15 reps", rest: "45s", img: "assets/exercises/dumbbell_lateral_raise/0.jpg", imgEnd: "assets/exercises/dumbbell_lateral_raise/1.jpg", detailId: "dumbbell_lateral_raise", tip: "Nâng ngang vai, cùi chỏ hơi cong tạo bờ vai vuông.", setupAngle: "Cùi chỏ dẫn hướng", mistake: "Không nhún người lấy đà." },
+      { name: "Single-Arm Dumbbell Row", target: "Lưng xô chống gù", machine: "Ghế & Tạ đơn", weight: "12kg - 14kg", sets: "4 hiệp x 12 cái/bên", rest: "45s", img: "assets/exercises/single_arm_dumbbell_row/0.jpg", imgEnd: "assets/exercises/single_arm_dumbbell_row/1.jpg", detailId: "single_arm_dumbbell_row", tip: "Kéo tạ sát hông, siết cơ xô ở đỉnh.", setupAngle: "Lưng song song sàn", mistake: "Không xoay vặn thân." },
+      { name: "Mountain Climbers", target: "Cơ bụng dưới & Tim phổi", machine: "Thảm tập", weight: "Bodyweight", sets: "4 hiệp x 30 giây", rest: "30s", img: "assets/exercises/mountain_climbers/0.jpg", imgEnd: "assets/exercises/mountain_climbers/1.jpg", detailId: "mountain_climbers", tip: "Kéo gối đều có kiểm soát, giữ hông thấp siết bụng.", setupAngle: "Tay chống thẳng vai", mistake: "Không nhổm mông quá cao." },
+      { name: "Bicycle Crunch", target: "Cơ liên sườn múi bụng", machine: "Thảm tập", weight: "Bodyweight", sets: "3 hiệp x 20 cái", rest: "45s", img: "assets/exercises/bicycle_crunch/0.jpg", imgEnd: "assets/exercises/bicycle_crunch/1.jpg", detailId: "bicycle_crunch", tip: "Xoay vai đưa cùi chỏ về phía đầu gối ép tan mỡ liên sườn.", setupAngle: "Nằm thảm", mistake: "Không kéo giật cổ." }
     ]
   },
   tue: defaultWeeklyData.tue,
